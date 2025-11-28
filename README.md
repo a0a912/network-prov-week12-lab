@@ -1,5 +1,7 @@
 # terraform-s3-backend-lab
 
+By Ahmed, Hanan and Kevin
+
 See lab instructions on D2L.
 
 - When is the state file created?
